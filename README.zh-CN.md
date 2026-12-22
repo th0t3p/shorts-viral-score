@@ -1,0 +1,82 @@
+# shorts-preflight-eval
+
+[English](README.md) · [简体中文](README.zh-CN.md)
+
+**发布前，先看看观众为什么会划走。** 这套 Agent Skill 用本地抽帧和八位无创作记忆的模拟观众，检查 YouTube Shorts、TikTok、Reels 的开头、后程峰值和互动理由，给出 GO / TWEAK / REWORK 建议。
+
+```mermaid
+flowchart LR
+    V[视频] --> F[零 Token 本地抽取 5/8 帧]
+    F --> P[8 位无记忆独立画像 Agent]
+    P --> R[留存评分 + 后程峰值 + 互动模拟]
+    R --> G[GO / TWEAK / REWORK]
+```
+
+“零 Token”只指本地 FFmpeg 预处理。后面的 Agent 评审会使用模型 Token；CLI 本身不会启动评委或打分。
+
+[看一份完整示例：🔴 REWORK 38/100 → 🟢 GO 81/100](examples/sample-report.md)。这是一份明确标注为虚构的演示报告，逐人列出评分、峰值与互动判断，不冒充真实实验。
+
+## 为什么要查后半段
+
+有些视频开头能留人，后面却没有笑点、反转或新发现。看完也找不到点赞、关注或试用的理由。v3 评分看内容是否适合信息流；v4 再查后程峰值和互动。游戏、工具视频还要确认观众知道它能玩、能用，并看得见入口。
+
+| 历史校准样本 | 维护者工作记录中的结果 |
+|---|---|
+| 12 个竞品账号、60 条 Shorts | GO 播放中位数 3,500，REWORK 为 796，相差约 **4.4 倍**。 |
+| 22 支内部视频、YouTube + TikTok 双平台 | YouTube 均播 308.0 vs 58.1，约 **5.3 倍**；一次同游戏同日 A/B 的平台播放差为 14.3 倍和 30.5 倍。 |
+| 9 个游戏频道、36 条高方差 Shorts | v3 与点赞率几乎无相关（rho −0.008），因此补上峰值与互动检查。 |
+| 同一批游戏样本 | Peak ≥5 的点赞数中位数 194，Peak ≤2 为 60，约 **3.2 倍点赞数**。高分组记录的点赞率为 3.09%；没有数据支持“点赞率提升 3.2 倍”。 |
+
+这些是维护者私有工作记录中的观察结果。仓库不含原始数据，外部无法据此独立复算，也不能把相关性当作因果或流量承诺。[完整数据口径与限制](SKILL.md#calibration-and-limits)。
+
+## 安装
+
+安装 Node.js 22.20+ 后，使用 [Skills CLI](https://skills.sh/docs)，按提示选择 Claude Code、OpenAI Codex、Antigravity 或 Cursor：
+
+```sh
+npx skills add th0t3p/shorts-preflight-eval
+```
+
+手动安装时，把整个仓库放入对应宿主支持的技能目录，保留 scripts、references 和 examples：Claude Code 常用 `.claude/skills/shorts-preflight-eval/`，Codex 用 `.agents/skills/shorts-preflight-eval/`，Antigravity 用 `.agents/skills/shorts-preflight-eval/`，Cursor 用 `.agents/skills/shorts-preflight-eval/`。路径参考[安装器当前文档](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)，版本间可能变化，优先用安装器。
+
+然后说“预检一下这条视频”或“盲测一下这个开头”。安装成功不代表宿主支持独立子 Agent；不支持时，要改用全新的独立会话，不能让刚剪完片的 Agent 在原对话中自评。
+
+## 本地脚本
+
+需要 Python 3.9+、`ffmpeg` 和 `ffprobe`；不需 Python 第三方包或付费 API。macOS 可运行 `brew install ffmpeg`，Ubuntu/Debian 可运行 `sudo apt install ffmpeg`，Windows 安装 FFmpeg 后把 bin 目录加入 PATH。
+
+在仓库或已安装技能目录中运行：
+
+```sh
+python3 scripts/shorts_preflight_prep.py clip.mp4 "你能找到吗？" --genre game-promo
+python3 scripts/shorts_preflight_prep.py lesson.mp4 "为什么越努力越焦虑" --genre culture-explainer --out-dir review
+python3 scripts/shorts_preflight_prep.py --help
+```
+
+默认在视频旁的 `_preflight/` 输出一张 JPEG 分镜图和一个 JSON，记录时长、首段音量、切镜与抽帧时间；同名结果会覆盖。JSON 包含本地路径，公开分享前要脱敏。
+
+支持 `game-promo`、`ugc-tool`、`culture-explainer`、`general-short` 四类。快剪通常抽 5 帧，科普或超过 35 秒的视频抽 8 帧。`auto` 仅按时长猜测：≤35 秒归游戏，>35 秒归科普；工具、口播等请显式指定类型。脚本按顺序处理、限制 FFmpeg 线程，不上传视频。
+
+## 报告怎么读
+
+每位评委独立判断停留或划走，给去广告感、情绪反差、原生角标与循环、节奏推进各打 0–10 分。权重为 40% / 30% / 20% / 10%，即 `4*d2 + 3*d3 + 2*d6 + d4`。
+
+总分 ≥70 为 GO 候选，45–<70 为 TWEAK，<45 为 REWORK。即使高分，只要模拟点赞 ≤1/8、后半段无真实峰值，或产品无人想点、入口不可达/被平台 UI 挡住，都降为 TWEAK。每份报告还要列出评论、收藏/转发、关注和试用意愿，每项写成 x/8，不当作真实转化率。
+
+分镜图看不出全部运动、配音或抽帧间发生的峰值。证据不足时应标明不确定，必要时让新评委看对应原片。无法隔离创作记忆或无法查看图像时，只能出物理诊断，盲测状态为 INCOMPLETE，不能冒充 GO。GO 是编辑建议，不会自动发布。
+
+## 从实际产品短视频中打磨
+
+我们在为 [Meow.exe](https://meowexe.com/) 游戏和 [Qilin Quest](https://qilinquest.com/) 文化讲解做短视频时，逐步整理了这套流程。除了开头能不能留人，也想提前发现“看完没反应”的后半段。
+
+两个首页在 2026-12-22 发布检查中均返回 HTTP 200。产品链接用于交代使用背景，不代表历史数据经过第三方验证。
+
+## 测试
+
+```sh
+python3 -B -m unittest discover -s tests -v
+```
+
+标准入口含永久回归测试和真实 FFmpeg 测试：生成 5 秒带声音与已知切镜的视频，检查 5/8 帧、无声、极短片、坏文件与缺失工具等情况。临时媒体测试后清理，不进仓库。CI 安装 FFmpeg 后运行相同入口。
+
+[技能正文](SKILL.md) · [公开结构参考](references/viral-patterns.md) · [更新记录](CHANGELOG.md) · [MIT 协议](LICENSE)

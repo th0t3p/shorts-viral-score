@@ -1,0 +1,11 @@
+# Changelog
+
+## 0.1.0 — 2026-12-22
+
+- Publish the English skill and English/Chinese quick starts under MIT.
+- Preserve v3 retention weights and v4 peak/engagement gates across four genres.
+- Specify fresh, independent viewer contexts and an honest incomplete-review fallback.
+- Distinguish private historical calibration from reproducible public evidence; correct the peak-group comparison to like count.
+- Include public pattern references and an explicitly fictional 38→81 worked report.
+- Preserve local frame, opening-audio and scene-cut analysis; add dependency help, bounded FFmpeg threads, sub-second safety, checked failures and temporary-frame cleanup.
+- Add permanent unit/integration tests and the matching CI entry.
