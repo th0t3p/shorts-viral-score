@@ -1,8 +1,10 @@
-# shorts-preflight-eval
+# shorts-viral-score
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-**Find the reason viewers swipe away before you publish.** An Agent Skill for YouTube Shorts, TikTok and Reels: local video diagnostics, eight fresh viewer personas, and a two-track release decision that checks both retention and the reason to engage.
+**Predict your YouTube Shorts, TikTok & Reels views and viral score before publishing.** An Agent Skill for short-video growth diagnostics: local FFmpeg retention analysis, eight fresh viewer personas, and GO / TWEAK / REWORK release gates.
+
+View prediction here means relative view potential and editorial risk. This release does not estimate an absolute view count; the viral score is a rubric-based assessment with a later-peak and engagement check.
 
 ```text
 Video
@@ -34,7 +36,7 @@ These are maintainer-reported observational results from private working records
 With Node.js 22.20+ installed, use the [Skills CLI](https://skills.sh/docs) and choose your host when prompted:
 
 ```sh
-npx skills add th0t3p/shorts-preflight-eval
+npx skills add th0t3p/shorts-viral-score
 ```
 
 The same command supports Claude Code, OpenAI Codex, Antigravity and Cursor. Skill discovery does not guarantee a host can launch isolated reviewers; [the isolation protocol](SKILL.md#non-negotiable-fresh-reviewers-with-no-creation-memory) explains the fallback to fresh sessions. No specific private agent-tool name is required.
@@ -43,10 +45,10 @@ For a project-local manual install, copy the complete repository (including scri
 
 | Host | Typical project location |
 |---|---|
-| Claude Code | `.claude/skills/shorts-preflight-eval/` |
-| OpenAI Codex | `.agents/skills/shorts-preflight-eval/` |
-| Antigravity | `.agents/skills/shorts-preflight-eval/` |
-| Cursor | `.agents/skills/shorts-preflight-eval/` |
+| Claude Code | `.claude/skills/shorts-viral-score/` |
+| OpenAI Codex | `.agents/skills/shorts-viral-score/` |
+| Antigravity | `.agents/skills/shorts-viral-score/` |
+| Cursor | `.agents/skills/shorts-viral-score/` |
 
 Paths follow the current [installer agent directory](https://github.com/vercel-labs/skills/blob/main/docs/agents.md); they may vary by host version, so prefer the installer. Ask: “Blind-review this short before publishing” or “预检一下这条视频”.
 

@@ -1,11 +1,11 @@
 ---
-name: shorts-preflight-eval
-description: Evaluate YouTube Shorts, TikTok and Reels before publishing with local frame extraction and eight fresh, stateless viewer personas. Use for short-video preflight, blind review, hook A/B tests, retention diagnosis, video checks, 预检一下, 检查一下这条视频, 盲测一下, 短视频预检, or 流量复盘. Routes game promos, tool UGC, culture explainers and general shorts; returns GO, TWEAK or REWORK with late-video peak and engagement checks.
+name: shorts-viral-score
+description: Predict YouTube Shorts, TikTok and Reels view potential before publishing with an AI short-video viral score, eight stateless viewer personas and local FFmpeg retention diagnostics. Use for viral score, views prediction, preflight blind review, hook A/B tests, traffic diagnosis, 播放量预测, 爆款打分, 发前流量诊断, 预检一下, 检查一下这条视频, or 盲测一下. Routes game promos, tool UGC, culture explainers and general shorts; returns GO, TWEAK or REWORK. Prediction means relative view potential, not an absolute view-count forecast.
 ---
 
-# Shorts preflight evaluation
+# Shorts viral score
 
-Catch weak openings and empty second halves before posting. Use v3 to assess feed-native retention quality and v4 to check whether viewers have a reason to react, return or try the product. These are simulated editorial judgments, not audience measurements or absolute view forecasts.
+Predict Shorts/TikTok/Reels view potential and diagnose weak openings or empty second halves before posting. Use v3 to assess feed-native retention quality and v4 to check whether viewers have a reason to react, return or try the product. These are simulated editorial judgments, not audience measurements or absolute view forecasts.
 
 ## Non-negotiable: fresh reviewers with no creation memory
 

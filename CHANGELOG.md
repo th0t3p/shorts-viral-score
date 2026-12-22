@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1 — 2026-12-22
+
+- Adopt shorts-viral-score as the public repository name and skill identifier.
+- Update English/Chinese positioning, installation commands and skill directories for views prediction and viral scoring.
+- Clarify that prediction describes relative view potential; no absolute view-count estimator is introduced.
+- Keep the existing FFmpeg CLI filename, scoring rules, calibration limits and test entry unchanged.
+
 ## 0.1.0 — 2026-12-22
 
 - Publish the English skill and English/Chinese quick starts under MIT, with a plain-text pipeline that renders without external diagram components.

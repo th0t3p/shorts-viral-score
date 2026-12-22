@@ -1,8 +1,10 @@
-# shorts-preflight-eval
+# shorts-viral-score
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-**发布前，先看看观众为什么会划走。** 这套 Agent Skill 用本地抽帧和八位无创作记忆的模拟观众，检查 YouTube Shorts、TikTok、Reels 的开头、后程峰值和互动理由，给出 GO / TWEAK / REWORK 建议。
+**发前预测短视频播放量与爆款打分。** 这套 Agent Skill 面向 YouTube Shorts、TikTok 和 Reels，用本地 FFmpeg 分析和八位无创作记忆的模拟观众，检查开头、后程峰值和互动理由，给出 GO / TWEAK / REWORK 建议。
+
+这里的“播放量预测”指相对播放潜力与发布风险判断。当前版本不输出精确播放量；爆款分来自明确的评分规则，还会检查后半段是否有峰值、观众有没有互动理由。
 
 ```text
 视频
@@ -34,10 +36,10 @@
 安装 Node.js 22.20+ 后，使用 [Skills CLI](https://skills.sh/docs)，按提示选择 Claude Code、OpenAI Codex、Antigravity 或 Cursor：
 
 ```sh
-npx skills add th0t3p/shorts-preflight-eval
+npx skills add th0t3p/shorts-viral-score
 ```
 
-手动安装时，把整个仓库放入对应宿主支持的技能目录，保留 scripts、references 和 examples：Claude Code 常用 `.claude/skills/shorts-preflight-eval/`，Codex 用 `.agents/skills/shorts-preflight-eval/`，Antigravity 用 `.agents/skills/shorts-preflight-eval/`，Cursor 用 `.agents/skills/shorts-preflight-eval/`。路径参考[安装器当前文档](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)，版本间可能变化，优先用安装器。
+手动安装时，把整个仓库放入对应宿主支持的技能目录，保留 scripts、references 和 examples：Claude Code 常用 `.claude/skills/shorts-viral-score/`，Codex 用 `.agents/skills/shorts-viral-score/`，Antigravity 用 `.agents/skills/shorts-viral-score/`，Cursor 用 `.agents/skills/shorts-viral-score/`。路径参考[安装器当前文档](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)，版本间可能变化，优先用安装器。
 
 然后说“预检一下这条视频”或“盲测一下这个开头”。安装成功不代表宿主支持独立子 Agent；不支持时，要改用全新的独立会话，不能让刚剪完片的 Agent 在原对话中自评。
 
