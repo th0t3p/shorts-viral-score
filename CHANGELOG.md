@@ -2,7 +2,7 @@
 
 ## 0.1.0 — 2026-12-22
 
-- Publish the English skill and English/Chinese quick starts under MIT.
+- Publish the English skill and English/Chinese quick starts under MIT, with a plain-text pipeline that renders without external diagram components.
 - Preserve v3 retention weights and v4 peak/engagement gates across four genres.
 - Specify fresh, independent viewer contexts and an honest incomplete-review fallback.
 - Distinguish private historical calibration from reproducible public evidence; correct the peak-group comparison to like count.

@@ -4,12 +4,12 @@
 
 **发布前，先看看观众为什么会划走。** 这套 Agent Skill 用本地抽帧和八位无创作记忆的模拟观众，检查 YouTube Shorts、TikTok、Reels 的开头、后程峰值和互动理由，给出 GO / TWEAK / REWORK 建议。
 
-```mermaid
-flowchart LR
-    V[视频] --> F[零 Token 本地抽取 5/8 帧]
-    F --> P[8 位无记忆独立画像 Agent]
-    P --> R[留存评分 + 后程峰值 + 互动模拟]
-    R --> G[GO / TWEAK / REWORK]
+```text
+视频
+  -> 零 Token 本地抽取 5/8 帧 + 物理参数
+  -> 8 位无记忆独立画像 Agent
+  -> 留存评分 + 后程峰值 + 互动模拟
+  -> GO / TWEAK / REWORK
 ```
 
 “零 Token”只指本地 FFmpeg 预处理。后面的 Agent 评审会使用模型 Token；CLI 本身不会启动评委或打分。

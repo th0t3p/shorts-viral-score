@@ -4,12 +4,12 @@
 
 **Find the reason viewers swipe away before you publish.** An Agent Skill for YouTube Shorts, TikTok and Reels: local video diagnostics, eight fresh viewer personas, and a two-track release decision that checks both retention and the reason to engage.
 
-```mermaid
-flowchart LR
-    V[Video] --> F[Zero-Token 5/8-Frame Strip]
-    F --> P[8 Stateless Persona Agents]
-    P --> R[Retention Score + Late Peak + Engagement]
-    R --> G[GO / TWEAK / REWORK]
+```text
+Video
+  -> Zero-Token 5/8-Frame Strip + Physical Diagnostics
+  -> 8 Stateless Persona Agents
+  -> Retention + Late Peak + Engagement Checks
+  -> GO / TWEAK / REWORK
 ```
 
 “Zero-token” applies to FFmpeg preprocessing only. The reviewer agents use model tokens. The CLI makes evidence; your agent host runs the panel.
