@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2 — 2026-12-22
+
+- Use Shorts Viral Score as the English and Chinese README display title.
+- Add an accessible, self-contained SVG with five schematic frames, local metrics and a fictional 38→81 comparison.
+- Show full redacted CLI metadata and an eight-persona terminal example inline in both READMEs; distinguish the separate full report scenario.
+
 ## 0.1.1 — 2026-12-22
 
 - Adopt shorts-viral-score as the public repository name and skill identifier.

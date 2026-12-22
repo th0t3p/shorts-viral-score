@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1030" viewBox="0 0 1200 1030" role="img" aria-labelledby="title desc">
+<title id="title">Shorts Viral Score: Before REWORK 38/100, After GO 81/100</title>
+<desc id="desc">Illustrative worked example, not a real review. Five schematic frames and local FFmpeg metrics above a before and after score comparison. After: Stay 7/8, Like 5/8, Comment 4/8, Save 3/8, Follow 4/8, Click 5/8.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#172b36}.muted{fill:#536674}.small{font-size:18px}.body{font-size:21px}.label{font-size:19px;font-weight:700}.mono{font-family:monospace;font-size:20px}</style>
+<rect x="1" y="1" width="1198" height="1028" rx="20" fill="#f5f7f8" stroke="#acbac3" stroke-width="2"/>
+<text x="36" y="51" font-size="29" font-weight="700">Shorts Viral Score</text>
+<text x="1164" y="49" text-anchor="end" class="small muted">Illustrative worked example</text>
+<text x="36" y="87" class="body muted">From frame evidence to a release decision</text>
+
+<rect x="36" y="112" width="216" height="168" rx="10" fill="#e1e8e9"/>
+<text x="50" y="139" class="label" >0.0s</text>
+<rect x="54" y="158" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="90" y="173" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="126" y="158" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="162" y="173" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="198" y="158" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<circle cx="74" cy="198" r="14" fill="#157463"/>
+<text x="50" y="260" class="small" >Challenge</text>
+<rect x="264" y="112" width="216" height="168" rx="10" fill="#e1e8e9"/>
+<text x="278" y="139" class="label" >0.8s</text>
+<rect x="282" y="158" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="318" y="173" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="354" y="158" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="390" y="173" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="426" y="158" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<circle cx="338" cy="198" r="14" fill="#157463"/>
+<circle cx="338" cy="198" r="23" fill="none" stroke="#157463" stroke-width="2"/>
+<text x="278" y="260" class="small" >First solve</text>
+<rect x="492" y="112" width="216" height="168" rx="10" fill="#e1e8e9"/>
+<text x="506" y="139" class="label" >1.5s</text>
+<rect x="510" y="158" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="546" y="173" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="582" y="158" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="618" y="173" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="654" y="158" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<circle cx="602" cy="198" r="14" fill="#157463"/>
+<text x="506" y="260" class="small" >Harder target</text>
+<rect x="720" y="112" width="216" height="168" rx="10" fill="#e1e8e9"/>
+<text x="734" y="139" class="label" >50%</text>
+<rect x="738" y="158" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="774" y="173" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="810" y="158" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="846" y="173" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="882" y="158" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<circle cx="866" cy="198" r="14" fill="#157463"/>
+<circle cx="866" cy="198" r="23" fill="none" stroke="#157463" stroke-width="2"/>
+<text x="734" y="260" class="small" >Reveal</text>
+<rect x="948" y="112" width="216" height="168" rx="10" fill="#e1e8e9"/>
+<text x="962" y="139" class="label" >End-1s</text>
+<rect x="966" y="158" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="1002" y="173" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="1038" y="158" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="1074" y="173" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<rect x="1110" y="158" width="24" height="45" rx="4" fill="#b5c6cc"/>
+<circle cx="1130" cy="198" r="14" fill="#157463"/>
+<text x="962" y="260" class="small" >Loop + entry</text>
+<rect x="36" y="298" width="1128" height="58" rx="10" fill="#172b36"/>
+<text x="56" y="334" class="label" style="fill:#ffffff" >LOCAL FFMPEG</text>
+<text x="300" y="334" class="mono" style="fill:#ffffff" >14.2s · Hook -14.8 dB · 9 cuts</text>
+<text x="1144" y="334" class="small" style="fill:#bdcdd4" text-anchor="end">schematic frames</text>
+<rect x="36" y="380" width="552" height="566" rx="12" fill="#ffffff" stroke="#c7d2d8"/>
+<text x="60" y="418" class="label" >Before</text>
+<circle cx="68" cy="456" r="8" fill="#b83c3c"/>
+<text x="88" y="464" class="label" style="fill:#b83c3c" >REWORK</text>
+<text x="564" y="467" text-anchor="end" font-size="43" font-weight="700" style="fill:#b83c3c">38<tspan font-size="23">/100</tspan></text>
+<text x="60" y="503" class="small" style="fill: #536674" >Logo first. Flat payoff. Hidden entry.</text>
+<text x="60" y="543" class="small" >Low ad feel · d2</text>
+<text x="564" y="543" class="small" text-anchor="end">3.00 / 10</text>
+<rect x="60" y="554" width="504" height="7" rx="3" fill="#e6ecee"/>
+<rect x="60" y="554" width="151.2" height="7" rx="3" fill="#b83c3c"/>
+<text x="60" y="598" class="small" >Emotion / contrast · d3</text>
+<text x="564" y="598" class="small" text-anchor="end">4.62 / 10</text>
+<rect x="60" y="609" width="504" height="7" rx="3" fill="#e6ecee"/>
+<rect x="60" y="609" width="233.1" height="7" rx="3" fill="#b83c3c"/>
+<text x="60" y="653" class="small" >Branding / loop · d6</text>
+<text x="564" y="653" class="small" text-anchor="end">4.12 / 10</text>
+<rect x="60" y="664" width="504" height="7" rx="3" fill="#e6ecee"/>
+<rect x="60" y="664" width="207.9" height="7" rx="3" fill="#b83c3c"/>
+<text x="60" y="708" class="small" >Progression · d4</text>
+<text x="564" y="708" class="small" text-anchor="end">3.88 / 10</text>
+<rect x="60" y="719" width="504" height="7" rx="3" fill="#e6ecee"/>
+<rect x="60" y="719" width="195.3" height="7" rx="3" fill="#b83c3c"/>
+<text x="60" y="773" class="label" >Peak Check</text>
+<text x="60" y="805" class="body" style="fill:#b83c3c" >1.5/10 · No later peak</text>
+<text x="60" y="848" class="small" style="fill:#536674" >8 PERSONAS · SIMULATED INTENT</text>
+<text x="60" y="884" class="body" >Stay 2/8</text>
+<text x="230" y="884" class="body" >Like 1/8</text>
+<text x="400" y="884" class="body" >Comment 0/8</text>
+<text x="60" y="918" class="body" >Save 0/8</text>
+<text x="230" y="918" class="body" >Follow 0/8</text>
+<text x="400" y="918" class="body" >Click 0/8</text>
+<rect x="612" y="380" width="552" height="566" rx="12" fill="#ffffff" stroke="#c7d2d8"/>
+<text x="636" y="418" class="label" >After</text>
+<circle cx="644" cy="456" r="8" fill="#157463"/>
+<text x="664" y="464" class="label" style="fill:#157463" >GO</text>
+<text x="1140" y="467" text-anchor="end" font-size="43" font-weight="700" style="fill:#157463">81<tspan font-size="23">/100</tspan></text>
+<text x="636" y="503" class="small" style="fill: #536674" >Puzzle first. Clear reveal. Visible entry.</text>
+<text x="636" y="543" class="small" >Low ad feel · d2</text>
+<text x="1140" y="543" class="small" text-anchor="end">8.12 / 10</text>
+<rect x="636" y="554" width="504" height="7" rx="3" fill="#e6ecee"/>
+<rect x="636" y="554" width="409.5" height="7" rx="3" fill="#157463"/>
+<text x="636" y="598" class="small" >Emotion / contrast · d3</text>
+<text x="1140" y="598" class="small" text-anchor="end">8.12 / 10</text>
+<rect x="636" y="609" width="504" height="7" rx="3" fill="#e6ecee"/>
+<rect x="636" y="609" width="409.5" height="7" rx="3" fill="#157463"/>
+<text x="636" y="653" class="small" >Branding / loop · d6</text>
+<text x="1140" y="653" class="small" text-anchor="end">8.12 / 10</text>
+<rect x="636" y="664" width="504" height="7" rx="3" fill="#e6ecee"/>
+<rect x="636" y="664" width="409.5" height="7" rx="3" fill="#157463"/>
+<text x="636" y="708" class="small" >Progression · d4</text>
+<text x="1140" y="708" class="small" text-anchor="end">7.88 / 10</text>
+<rect x="636" y="719" width="504" height="7" rx="3" fill="#e6ecee"/>
+<rect x="636" y="719" width="396.9" height="7" rx="3" fill="#157463"/>
+<text x="636" y="773" class="label" >Peak Check</text>
+<text x="636" y="805" class="body" style="fill:#157463" >7.25/10 · Reveal at 8.4s</text>
+<text x="636" y="848" class="small" style="fill:#536674" >8 PERSONAS · SIMULATED INTENT</text>
+<text x="636" y="884" class="body" >Stay 7/8</text>
+<text x="806" y="884" class="body" >Like 5/8</text>
+<text x="976" y="884" class="body" >Comment 4/8</text>
+<text x="636" y="918" class="body" >Save 3/8</text>
+<text x="806" y="918" class="body" >Follow 4/8</text>
+<text x="976" y="918" class="body" >Click 5/8</text>
+<text x="36" y="982" class="small" style="fill:#536674" >Fictional inputs and judgments. No video or reviewer agents were run for this example.</text>
+<text x="36" y="1010" class="small" style="fill:#536674" >Score = 4×d2 + 3×d3 + 2×d6 + d4 · Rounded dimensions shown · Intent is not conversion.</text>
+</svg>

@@ -1,4 +1,4 @@
-# shorts-viral-score
+# Shorts Viral Score
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
@@ -16,7 +16,60 @@ Video
 
 “Zero-token” applies to FFmpeg preprocessing only. The reviewer agents use model tokens. The CLI makes evidence; your agent host runs the panel.
 
-[See the sample report: 🔴 REWORK 38/100 → 🟢 GO 81/100](examples/sample-report.md). It is an explicitly fictional worked example, with all eight judgments and arithmetic visible.
+## Example Output
+
+![Shorts Viral Score Example Output](assets/demo-output.svg)
+
+Illustrative worked example: fictional inputs and judgments, not a real review or measured lift. The five frames are schematic; no video or reviewer agents were run to make this demo.
+
+CLI JSON (all fields shown; local paths replaced with relative placeholders):
+
+```json
+{
+  "mp4_path": "clip.mp4",
+  "title": "Find the hidden target",
+  "genre": "game-promo",
+  "layout": "1x5",
+  "strip_image": "_preflight/clip_preflight_1x5.jpg",
+  "duration_sec": 14.2,
+  "has_audio": true,
+  "first_1.5s_mean_db": -14.8,
+  "first_1.5s_max_db": -2.1,
+  "scene_cuts_total": 9,
+  "scene_cuts_first_3s": 3,
+  "cuts_per_10s": 6.34,
+  "frame_timestamps": [
+    0.0,
+    0.8,
+    1.5,
+    7.1,
+    13.2
+  ]
+}
+```
+
+```text
+# Agent-host output (illustrative format; the CLI does not run reviewers)
+# Dimensions: d2/d3/d6/d4. S=Stay L=Like C=Comment V=Save F=Follow K=Click
+Persona                   Dimensions  Score Peak S L C V F K
+fast_genz                 8/8/7/8        78    7  Y Y Y - - Y
+ad_skeptic                7/8/7/8        74    6  - - - - - -
+silent_scroller           8/8/8/8        80    7  Y Y - Y - Y
+pet_lover                 9/8/9/8        86    8  Y Y Y - Y Y
+casual_gamer              9/9/9/9        90    9  Y Y Y Y Y Y
+curiosity_seeker          8/9/9/7        84    8  Y Y Y Y - Y
+holiday_or_trend_viewer   8/8/8/8        80    6  Y - - - Y -
+algo_editor               8/7/8/7        76    7  Y - - - Y -
+Before: REWORK 38/100 | d2/d3/d6/d4 = 3.000/4.625/4.125/3.875
+        Peak 1.5/10; no later peak | Stay 2/8; Like 1/8; others 0/8
+After:  GO 81/100 | d2/d3/d6/d4 = 8.125/8.125/8.125/7.875
+        Peak 7.25/10; reveal at 8.4s; entry assumed verified
+Stay 7/8 · Like 5/8 · Comment 4/8 · Save 3/8 · Follow 4/8 · Click 5/8
+# Save is separate from Share; the full review also records Save/Share union.
+# GO assumes motion/entry checks. Simulated intent is not measured conversion.
+```
+
+[Full report format and reasoning](examples/sample-report.md). That separate 12-second fictional scenario uses different engagement counts.
 
 ## Why two tracks?
 
