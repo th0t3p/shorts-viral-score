@@ -8,4 +8,4 @@
 - Distinguish private historical calibration from reproducible public evidence; correct the peak-group comparison to like count.
 - Include public pattern references and an explicitly fictional 38→81 worked report.
 - Preserve local frame, opening-audio and scene-cut analysis; add dependency help, bounded FFmpeg threads, sub-second safety, checked failures and temporary-frame cleanup.
-- Add permanent unit/integration tests and the matching CI entry.
+- Add permanent unit/integration tests and the matching CI entry. Pin the Python 3.9 minimum-runtime CI to Ubuntu 22.04; use Node 24-based Actions to avoid moving-runner incompatibilities.
